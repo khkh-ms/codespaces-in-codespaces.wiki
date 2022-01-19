@@ -1,5 +1,5 @@
 ### WEBSITE_NODE_DEFAULT_VERSION is not working in Linux.
-- `WEBSITE_NODE_DEFAULT_VERSION` is Windows only property. [Click here ](https://docs.microsoft.com/en-us/azure/azure-functions/functions-app-settings#website_node_default_version) for information. 
+- `WEBSITE_NODE_DEFAULT_VERSION` is Windows only property. [Click here ](https://docs.microsoft.com/en-us/azure/azure-functions/functions-app-settings#website_node_default_version) for more information. 
 - Linux apps should use `LinuxFxVersion` setting. 
 
 ### How `linuxFxVersion` is added in an ARM template?
